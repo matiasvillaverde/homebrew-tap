@@ -1,8 +1,8 @@
 class AgentVpn < Formula
   desc "VPN CLI for AI agents: debug CDNs and test latency worldwide via WireGuard"
   homepage "https://github.com/matiasvillaverde/agent-vpn"
-  url "https://github.com/matiasvillaverde/agent-vpn/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "16d0a391b5ddabf682272ff7a88e4aaba0ef5dd27b4a578f55bcf7123e6fba56"
+  url "https://github.com/matiasvillaverde/agent-vpn/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "e9d5bde2d189a370af8370d85b958ba0d0dc599ce0339dcc4a6a49f7a3f1ca78"
   license "MIT"
 
   depends_on "rust" => :build
